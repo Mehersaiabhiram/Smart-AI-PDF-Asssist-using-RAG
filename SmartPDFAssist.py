@@ -20,7 +20,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma 
 response = ChatGroq(
     model = 'openai/gpt-oss-20b',
-    api_key = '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',
+    api_key = '',
     max_tokens = 1000)
 pdf_files = [
     r"C:\Users\meher\Videos\Captures\doc\SCT_UNIT-1.pdf",
